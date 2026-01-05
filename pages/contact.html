@@ -14,52 +14,90 @@
             <ul class="nav-links">
                 <li><a class="nav-link" href="">Home</a></li>
                 <li><a class="nav-link" href="">Diensten</a></li>
-                <li><a class="nav-link" href="">Contact</a></li>
+                <li><a class="nav-link active" href="">Contact</a></li>
             </ul>
         </nav>
     </header>
     <main>
         <h2>Contact</h2>
-        <div>
-            <section>
-                <h4>Contact gegevens:</h4>
-                <div class="info-box">
-                    <span class="material-symbols-outlined icon">phone_in_talk</span>
-                    <div>
-                        <p>Telefoonnummer:</p>
-                        <p>0575 545 714</p>
+        <section>
+            <div class="box contact">
+                <div>
+                    <h4>Contact gegevens:</h4>
+                    <div class="info-box">
+                        <span class="material-symbols-outlined icon">phone_in_talk</span>
+                        <div>
+                            <p>Telefoonnummer:</p>
+                            <p>0575 545 714</p>
+                        </div>
+                    </div>
+                    <div class="info-box">
+                        <span class="material-symbols-outlined icon">mail</span>
+                        <div>
+                            <p>Email:</p>
+                            <a href="mailto:UrbanBarber@gmail.com">UrbanBarber@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="info-box">
+                        <span class="material-symbols-outlined icon">location_on</span>
+                        <div>
+                            <p>Locatie:</p>
+                            <p>Paardenpad 76,</p>
+                            <p>Deventer</p>
+                        </div>
                     </div>
                 </div>
-                <div class="info-box">
-                    <span class="material-symbols-outlined icon">mail</span>
-                    <div>
-                        <p>Email:</p>
-                        <a href="mailto:UrbanBarber@gmail.com">UrbanBarber@gmail.com</a>
+                <div>
+                    <h4>Openingstijden:</h4>
+                    <div class="info-box ">
+                        <span class="material-symbols-outlined icon">schedule</span>
+                        <div>
+                            <p class="time">maandag: <span>9:00 - 17:00</span></p>
+                            <p class="time">dinsdag: <span>9:00 - 17:00</span></p>
+                            <p class="time">woensdag: <span>9:00 - 17:00</span></p>                        
+                            <p class="time">donderdag: <span>9:00 - 17:00</span></p>
+                            <p class="time">vrijdag: <span>9:00 - 20:00</span></p>
+                            <p class="time">zaterdag: <span>9:00 - 16:00</span></p>
+                        </div>
                     </div>
-                </div>
-                <div class="info-box">
-                    <span class="material-symbols-outlined icon">location_on</span>
-                    <div>
-                        <p>Locatie:</p>
-                        <p>Paardenpad 76,</p>
-                        <p>Deventer</p>
+                </div> 
+            </div>
+            <div class="box">
+                <form action="" class="contact-form">
+                    <span class="text-sm">* verplicht</span>
+                    <div class="form-group">
+                        <label for="first-name"><span class="text-sm">*</span>Voornaam:</label>
+                        <input type="text" name="first-name" id="first-name" required>                       
                     </div>
-                </div>
-            </section>
-            <section>
-                <h4>Openingstijden:</h4>
-                <div class="info-box">
-                    <span class="material-symbols-outlined icon">schedule</span>
-                    <div>
-                        <p>mon-fri: 9:00 - 17:00</p>
-                        <p>sat: 9:00 - 15:00</p>
-                    </div>
-                </div>
 
-            </section>               
-        </div>
+                    <div class="form-group">
+                        <label for="last-name"><span class="text-sm">*</span>Achternaam: </label>
+                        <input type="text" name="last-name" id="last-name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email"><span class="text-sm">*</span>Email:</label>
+                        <input type="email" name="email" id="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone-number"><span class="text-sm">*</span>Telefoonnummer:</label>
+                        <input type="tel" name="phone-number" id="phone-number" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message"><span class="text-sm">*</span>Bericht:</label>
+                        <textarea name="message" id="message"  required></textarea>
+                    </div>
+
+                    <button type="submit" id="send-button">Verzend bericht</button>
+                </form>
+            </div>            
+        </section>
      
     </main>
-    <footer></footer>
+    <footer>
+        <p>&copy Copyright by The Flying Fridge 2025</p>
+    </footer>
 </body>
 </html>
