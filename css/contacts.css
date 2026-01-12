@@ -29,6 +29,7 @@ body{
     display: flex;
     flex-direction: column;
 }
+
 /*header*/
 header{
     box-shadow: 0 2px 6px var(--gold);
@@ -46,6 +47,12 @@ header{
 header h1{
     font-size: clamp(1.5rem, 4vw, 2rem);
 }
+@media (min-width: 555px) {
+    header{
+        justify-content: space-between;
+    }
+}
+
 /* navbar*/
 .nav-links{
     display: flex;
@@ -78,6 +85,22 @@ section{
     width: 70%;
     border-radius: 8px;
 }
+
+.info-box{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    padding-bottom: 4px;
+}
+.info-box:not(:last-child){
+    border-bottom: 1px solid var(--gold);
+}
+
+.icon{
+    color: var(--gold);
+}
+
 .contact-info{
     display: grid;
     grid-template-columns: 1fr;
@@ -92,19 +115,6 @@ section{
     background-color: var(--gold);         
 }
 
-.info-box{
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin-bottom: 10px;
-    padding-bottom: 4px;
-}
-.info-box:not(:last-child){
-    border-bottom: 1px solid var(--gold);
-}
-.icon{
-    color: var(--gold);
-}
 .times{
     justify-content: center;
 }
@@ -113,8 +123,6 @@ section{
     justify-content: space-between;
     gap: 20px;
 }
-
-
 
 .contact-form{
     height: 100%;
@@ -140,7 +148,7 @@ textarea, input{
 textarea{
     min-height: 150px;
 }
-input, input:is(:-webkit-autofill, :autofill){
+input{
     outline: none;
     border: none;
     border-bottom: 2px solid var(--gold);
@@ -148,7 +156,16 @@ input, input:is(:-webkit-autofill, :autofill){
     color: white;
     padding: 0 0 2px 5px;
 }
-.form-group:focus-within label:not([for="message"]) {
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px var(--grey) inset;
+  -webkit-text-fill-color: white;
+}
+.form-group:focus-within label:not([for="message"]),
+.form-group:has(input:not(:placeholder-shown)) label {
   bottom: 25px;
   font-size: 0.85rem;
 }
@@ -162,9 +179,6 @@ input, input:is(:-webkit-autofill, :autofill){
     cursor: pointer;    
 }
 
-
-
-
 footer{
     padding: 10px 0 10px 0;
     border-top: 1px var(--gold) solid;
@@ -174,8 +188,3 @@ footer{
 }
 
 
-@media (min-width: 555px) {
-    header{
-        justify-content: space-between;
-    }
-}
